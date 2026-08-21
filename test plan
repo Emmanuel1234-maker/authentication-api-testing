@@ -1,0 +1,67 @@
+# Authentication API Test Plan
+
+ 1. Objective
+
+The objective of this test is to verify that the authentication API correctly handles user registration, login, authentication tokens, valid requests, invalid requests, and unauthorized access.
+
+## 2. Scope
+
+Testing will cover:
+
+- User registration
+- User login
+- Authentication/token handling
+- Valid credentials
+- Invalid credentials
+- Missing required fields
+- Invalid input
+- Unauthorized requests
+- HTTP status codes
+- Response body validation
+- Error handling
+
+## 3. Testing Approach
+
+The API will be tested using Postman.
+
+Testing will include:
+
+- Positive testing
+- Negative testing
+- Functional testing
+- Boundary and validation checks
+- Authentication testing
+- Response validation
+
+## 4. Test Environment
+
+**Tool:** Postman  
+**API:** Authentication API  
+**Testing Type:** Manual API Testing
+
+## 5. Entry Criteria
+
+Testing begins when:
+
+- API endpoints are available
+- Required test credentials are available
+- API documentation or endpoint information is available
+
+## 6. Exit Criteria
+
+Testing will be considered complete when:
+
+- Planned test cases have been executed
+- Results have been documented
+- Defects have been recorded where applicable
+- Final test results have been reviewed
+
+## 7. Deliverables
+
+- Test Plan
+- Test Cases
+- Postman Collection
+- Test Execution Report
+- Bug Reports (if applicable)
+- Screenshots/Evidence
+- README
